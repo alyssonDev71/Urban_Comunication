@@ -1,0 +1,6 @@
+{
+  "name": "Salvador Urbano - Gestão de Solicitações",
+  "description": "Sistema de Gestão e Acompanhamento de Solicitações Urbanas da Cidade de Salvador",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
